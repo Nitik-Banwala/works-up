@@ -14,7 +14,7 @@ const Working = () => {
                 <div className='flex min-[980px]:flex-row items-center flex-col gap-4 lg:justify-between w-full '>
                     <div>
                         <Image
-                            src={'/working2.png'}
+                            src={'/assets/images/working2.png'}
                             width={653}
                             height={529}
                             alt='working' className='lg:translate-x-[-15%] -ml-20 lg:ml-0 md:mt-0 mt-8  w-full md:max-w-[653.1px] md:h-[529.1px]' />

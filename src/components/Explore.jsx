@@ -16,7 +16,7 @@ const Explore = () => {
 
             <div className='absolute sm:flex hidden right-0 z-[-1] -mt-10'>
                 <Image
-                    src={'/elipsone.png'}
+                    src={'/assets/images/elipsone.png'}
                     width={192.15}
                     height={237.62}
                     alt='elipsone'

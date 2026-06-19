@@ -5,7 +5,7 @@ import Image from 'next/image'
 const Hero = () => {
   return (
     <div>
-      <div className="bg-[url('/herobg.png')] flex flex-col items-center bg-center bg-cover bg-no-repeat min-h-200 h-full w-full px-4 sm:px-6 lg:px-8">
+      <div className="bg-[url('/assets/images/herobg.png')] flex flex-col items-center bg-center bg-cover bg-no-repeat min-h-200 h-full w-full px-4 sm:px-6 lg:px-8">
         <div className='pt-31 flex items-center Outfit flex-col w-full'>
 
           <div className='w-[271.1px] flex items-center justify-center h-[29.1px] rounded-3xl bg-white/70'>
@@ -32,7 +32,7 @@ const Hero = () => {
             </div>
           </div>
           <Image
-            src={'/roadmap.png'}
+            src={'/assets/images/roadmap.png'}
             alt='roadmap'
             width={1100}
             height={600}

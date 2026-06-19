@@ -4,7 +4,7 @@ import React from 'react'
 const Mission = () => {
     return (
         <div className='px-4'>
-            <div className="max-w-285 mx-auto w-full bg-[url('/featursbg.png')] bg-cover flex flex-col justify-between bg-center bg-no-repeat min-h-[789.1px] px-4 sm:px-6 lg:px-0">
+            <div className="max-w-285 mx-auto w-full bg-[url('/assets/images/featursbg.png')] bg-cover flex flex-col justify-between bg-center bg-no-repeat min-h-[789.1px] px-4 sm:px-6 lg:px-0">
 
                 <div className='w-full flex flex-col lg:flex-row justify-center lg:justify-between lg:pl-10 gap-8 lg:gap-0'>
                     <div className='mt-10'>
@@ -15,7 +15,7 @@ const Mission = () => {
                         </p>
                     </div>
                     <Image
-                        src={'/mission.png'}
+                        src={'/assets/images/mission.png'}
                         width={573}
                         height={381}
                         alt='mission'
@@ -25,7 +25,7 @@ const Mission = () => {
 
                 <div className='w-full flex flex-col-reverse lg:flex-row gap-8 lg:gap-16.5'>
                     <Image
-                        src={'/solution.png'}
+                        src={'/assets/images/solution.png'}
                         width={573}
                         height={381}
                         alt='solution'

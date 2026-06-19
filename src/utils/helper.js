@@ -1,5 +1,6 @@
 import Icons from "@/components/common/Icons";
 
+
 export const NAV_LINKS = ['Chat Room', 'Invest', 'Become a Co-Founder',]
 export const SLIDER = [
     {
@@ -193,7 +194,7 @@ export const CARDS_DATA = [
         hoverShadow: 'hover:shadow-[2px_4px_23px_0px_#078DFC40]',
         heading: 'Updated with your  Dashboard',
         para: 'Lorem ipsum dolor sit amet consectetur. Non eget amet et vel amet at quisque tincidunt ornare. Erat at sed aenean vestibulum pellentesque vulputate. ',
-        image: '/dashboard.png',
+        image: '/assets/images/dashboard.png',
         imageClass: 'h-[292.1px] w-[320px]',
         dotsClass: 'translate-y-[75%] h-fit',
     },
@@ -207,7 +208,7 @@ export const CARDS_DATA = [
         hoverShadow: 'hover:shadow-[2px_4px_23px_0px_#E939D940]',
         heading: 'Accounts',
         para: 'Lorem ipsum dolor sit amet consectetur. Non eget amet et vel amet at quisque tincidunt ornare. Erat at sed aenean vestibulum pellentesque vulputate. ',
-        image: '/account.png',
+        image: '/assets/images/account.png',
         imageClass: 'h-[292.1px] ml-7 w-[450.1px]',
         dotsClass: '',
     },
@@ -221,7 +222,7 @@ export const CARDS_DATA = [
         hoverShadow: 'hover:shadow-[2px_4px_23px_0px_#86AFF040]',
         heading: 'Cards',
         para: 'Lorem ipsum dolor sit amet consectetur. Non eget amet et vel amet at quisque tincidunt ornare. Erat at sed aenean vestibulum pellentesque vulputate.  ',
-        image: '/cards.png',
+        image: '/assets/images/cards.png',
         imageClass: 'h-[292.1px] w-[370.1px] -mr-4',
         dotsClass: 'translate-y-[325%] -mr-1 h-fit',
     },
@@ -289,4 +290,40 @@ export const STATS = [
   { value: 524, prefix: "+", label: "Success Members" },
   { value: 35, prefix: "+", label: "Active Teams" },
   { value: 420, prefix: "+", label: "Happy Customers" },
+];
+export const FAQA = [
+  {
+    question: "Q1 What is WorkUp's visionary approach?",
+    answer:
+      "WorkUp envisions becoming the ultimate integrated business automation platform, leveraging AI and automation to empower business owners and accounting professionals. Our goal is to revolutionise the accessibility and management of financial information, leading to unparalleled efficiency and control.",
+  },
+  {
+    question: "Q2 How does WorkUp tackle financial control challenges using AI?",
+    answer:
+      "WorkUp uses AI to flag anomalies, forecast cash flow, and surface the numbers that matter before they become problems, so owners stay in control without living in a spreadsheet.",
+  },
+  {
+    question:
+      "Q3 How does WorkUp's real-time automation set it apart in the realm of finance?",
+    answer:
+      "Transactions, transfers, and reconciliations update the moment they happen, giving every account holder a live, accurate picture instead of a once-a-month snapshot.",
+  },
+  {
+    question:
+      "Q4 How does WorkUp redefine the role of accounting professionals with automation?",
+    answer:
+      "By automating the repetitive parts of bookkeeping, WorkUp frees accountants to focus on advisory work, strategy, and the judgment calls software can't make.",
+  },
+  {
+    question:
+      "Q5 Why is WorkUp the perfect choice for businesses seeking financial empowerment?",
+    answer:
+      "WorkUp combines locked accounts, auto transfer rules, and granular permissions in one platform, giving growing businesses bank-grade structure without the overhead.",
+  },
+  {
+    question:
+      "Q6 How does WorkUp showcase its genuine commitment to businesses' success?",
+    answer:
+      "From 24/7 support to continuous product investment guided by customer feedback, WorkUp is built around staying useful long after the first sign-up.",
+  },
 ];

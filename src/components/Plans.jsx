@@ -7,13 +7,13 @@ import Icons from "./common/Icons";
 export default function Plans() {
     const [hovered, setHovered] = useState(null);
     return (
-        <div className="flex flex-col items-center">
+        <div className="flex flex-col sm:mt-15 mt-10 md:mt-26.75 items-center">
             <Icons icon={'line'} />
             <h2 className='font-medium text-40 leading-120 mt-2.5 text-dark text-center'>
                 How it’s working
             </h2>
 
-            <div className="mx-auto grid w-full max-w-286 grid-cols-1 gap-6 px-4 py-16 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mx-auto grid w-full max-w-286 grid-cols-1 gap-6 px-4 pt-14.25 pb-13 sm:grid-cols-2 lg:grid-cols-3">
                 {TIERS.map((tier, index) => {
                     const active = hovered === index;
 
