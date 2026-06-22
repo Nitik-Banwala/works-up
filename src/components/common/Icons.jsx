@@ -380,22 +380,256 @@ const Icons = ({ icon }) => {
         ),
         tick: (
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M10 0C4.486 0 0 4.486 0 10C0 15.514 4.486 20 10 20C15.514 20 20 15.514 20 10C20 4.486 15.514 0 10 0ZM8.001 14.413L4.288 10.708L5.7 9.292L7.999 11.587L13.293 6.293L14.707 7.707L8.001 14.413Z" fill="url(#paint0_linear_273_2214)"/>
-<defs>
-<linearGradient id="paint0_linear_273_2214" x1="3.45419e-08" y1="3.95603" x2="19.9268" y2="4.22964" gradientUnits="userSpaceOnUse">
-<stop stop-color="#994FFF"/>
-<stop offset="1" stop-color="#4AB6FE"/>
-</linearGradient>
-</defs>
-</svg>
+                <path d="M10 0C4.486 0 0 4.486 0 10C0 15.514 4.486 20 10 20C15.514 20 20 15.514 20 10C20 4.486 15.514 0 10 0ZM8.001 14.413L4.288 10.708L5.7 9.292L7.999 11.587L13.293 6.293L14.707 7.707L8.001 14.413Z" fill="url(#paint0_linear_273_2214)" />
+                <defs>
+                    <linearGradient id="paint0_linear_273_2214" x1="3.45419e-08" y1="3.95603" x2="19.9268" y2="4.22964" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#994FFF" />
+                        <stop offset="1" stop-color="#4AB6FE" />
+                    </linearGradient>
+                </defs>
+            </svg>
 
 
         ),
-        tick2:(
+        tick2: (
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M10 0C4.486 0 0 4.486 0 10C0 15.514 4.486 20 10 20C15.514 20 20 15.514 20 10C20 4.486 15.514 0 10 0ZM8.001 14.413L4.288 10.708L5.7 9.292L7.999 11.587L13.293 6.293L14.707 7.707L8.001 14.413Z" fill="#FAFAFA"/>
-</svg>
+                <path d="M10 0C4.486 0 0 4.486 0 10C0 15.514 4.486 20 10 20C15.514 20 20 15.514 20 10C20 4.486 15.514 0 10 0ZM8.001 14.413L4.288 10.708L5.7 9.292L7.999 11.587L13.293 6.293L14.707 7.707L8.001 14.413Z" fill="#FAFAFA" />
+            </svg>
 
+
+        ),
+        elipsone: (
+            <svg width="92" height="239" viewBox="0 0 92 239" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="65.9922" y="157.185" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="65.9922" y="168.277" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="65.9922" y="179.368" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="65.9922" y="190.46" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="65.9922" y="201.551" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="65.9922" y="212.643" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="65.9922" y="223.734" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="65.9922" y="234.825" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="77.9961" y="157.185" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="77.9961" y="168.277" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="77.9961" y="179.368" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="77.9961" y="190.46" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="77.9961" y="201.551" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="77.9961" y="212.643" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="77.9961" y="223.734" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="77.9961" y="234.825" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="90" y="157.185" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="90" y="168.277" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="90" y="179.368" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="90" y="190.46" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="90" y="201.551" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="90" y="212.643" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="90" y="223.734" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="90" y="234.825" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M96.9613 1.42276C125.129 4.60068 138.821 34.0422 156.127 56.4923C172.843 78.176 197.036 98.4888 192.618 125.509C188.008 153.694 161.556 172.032 135.368 183.429C110.584 194.215 82.9341 195.082 58.2957 183.966C32.8207 172.472 12.6061 151.562 5.07878 124.647C-2.92564 96.0265 0.530873 64.7668 18.2959 40.942C36.751 16.1917 66.2825 -2.03847 96.9613 1.42276Z" stroke="url(#paint0_linear_7628_386)" stroke-width="2" />
+                <defs>
+                    <linearGradient id="paint0_linear_7628_386" x1="239.271" y1="-85.5939" x2="36.8153" y2="130.518" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#FBC524" />
+                        <stop offset="0.52" stop-color="#E939D9" />
+                        <stop offset="1" stop-color="#2ABAE9" />
+                    </linearGradient>
+                </defs>
+            </svg>
+
+        ),
+        elipstwo: (
+            <svg width="106" height="270" viewBox="0 0 106 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.867188" y="188.185" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="0.867188" y="199.277" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="0.867188" y="210.368" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="0.867188" y="221.46" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="0.867188" y="232.551" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="0.867188" y="243.643" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="0.867188" y="254.734" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="0.867188" y="265.826" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.8672" y="188.185" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.8672" y="199.277" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.8672" y="210.368" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.8672" y="221.46" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.8672" y="232.551" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.8672" y="243.643" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.8672" y="254.734" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.8672" y="265.826" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.8711" y="188.185" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.8711" y="199.277" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.8711" y="210.368" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.8711" y="221.46" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.8711" y="232.551" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.8711" y="243.643" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.8711" y="254.734" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.8711" y="265.826" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M7.8285 1.42263C35.9963 4.60056 49.6879 34.0421 66.9945 56.4922C83.7101 78.1758 107.904 98.4887 103.485 125.508C98.8753 153.694 72.4233 172.031 46.2355 183.428C21.451 194.215 -6.19871 195.081 -30.8372 183.966C-56.3122 172.472 -76.5267 151.562 -84.054 124.647C-92.0585 96.0264 -88.6019 64.7667 -70.8369 40.9419C-52.3818 16.1916 -22.8503 -2.03859 7.8285 1.42263Z" stroke="url(#paint0_linear_7628_387)" stroke-width="2" />
+                <defs>
+                    <linearGradient id="paint0_linear_7628_387" x1="150.138" y1="-85.594" x2="-52.3175" y2="130.518" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#FBC524" />
+                        <stop offset="0.52" stop-color="#E939D9" />
+                        <stop offset="1" stop-color="#2ABAE9" />
+                    </linearGradient>
+                </defs>
+            </svg>
+
+
+        ),
+        elipsthree: (
+            <svg width="96" height="193" viewBox="0 0 96 193" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M96.9613 1.4227C125.129 4.60062 138.821 34.0422 156.127 56.4923C172.843 78.1759 197.036 98.4887 192.618 125.508C188.008 153.694 161.556 172.031 135.368 183.428C110.584 194.215 82.9341 195.081 58.2957 183.966C32.8207 172.472 12.6061 151.562 5.07878 124.647C-2.92564 96.0264 0.530873 64.7668 18.2959 40.942C36.751 16.1916 66.2825 -2.03853 96.9613 1.4227Z" stroke="url(#paint0_linear_273_2154)" stroke-width="2" />
+                <defs>
+                    <linearGradient id="paint0_linear_273_2154" x1="239.271" y1="-85.5939" x2="36.8153" y2="130.518" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#FBC524" />
+                        <stop offset="0.52" stop-color="#E939D9" />
+                        <stop offset="1" stop-color="#2ABAE9" />
+                    </linearGradient>
+                </defs>
+            </svg>
+
+        ),
+        elipsfour: (
+            <svg width="57" height="131" viewBox="0 0 57 131" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M-4.53433 10.0092C13.063 11.9945 21.6166 30.3876 32.4285 44.4129C42.8713 57.9593 57.9857 70.6494 55.2252 87.5295C52.3455 105.138 35.82 116.594 19.4597 123.714C3.97605 130.452 -13.2976 130.994 -28.69 124.049C-44.605 116.869 -57.2337 103.806 -61.9362 86.9914C-66.9368 69.1111 -64.7775 49.5822 -53.6791 34.6981C-42.1496 19.2358 -23.7004 7.84683 -4.53433 10.0092Z" stroke="url(#paint0_linear_7628_389)" stroke-width="2" />
+                <rect x="4.05078" y="-3.34497" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="4.05078" y="7.74658" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="4.05078" y="18.838" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="4.05078" y="29.9294" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="4.05078" y="41.021" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="4.05078" y="52.1123" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="16.0547" y="-3.34497" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="16.0547" y="7.74658" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="16.0547" y="18.838" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="16.0547" y="29.9294" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="16.0547" y="41.021" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="16.0547" y="52.1123" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="28.0547" y="-3.34497" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="28.0547" y="7.74658" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="28.0547" y="18.838" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="28.0547" y="29.9294" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="28.0547" y="41.021" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="28.0547" y="52.1123" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="40.0586" y="-3.34497" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="40.0586" y="7.74658" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="40.0586" y="18.838" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="40.0586" y="29.9294" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="40.0586" y="41.021" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="40.0586" y="52.1123" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="52.0625" y="-3.34497" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="52.0625" y="7.74658" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="52.0625" y="18.838" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="52.0625" y="29.9294" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="52.0625" y="41.021" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="52.0625" y="52.1123" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <defs>
+                    <linearGradient id="paint0_linear_7628_389" x1="84.3708" y1="-44.3529" x2="-42.1094" y2="90.6588" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#FBC524" />
+                        <stop offset="0.52" stop-color="#E939D9" />
+                        <stop offset="1" stop-color="#2ABAE9" />
+                    </linearGradient>
+                </defs>
+            </svg>
+
+        ),
+        elipsfive: (
+            <svg width="88" height="122" viewBox="0 0 88 122" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M85.8429 1.26423C68.2456 3.24958 59.692 21.6426 48.8801 35.6679C38.4373 49.2144 23.3229 61.9044 26.0834 78.7845C28.9631 96.3931 45.4885 107.849 61.8489 114.969C77.3325 121.707 94.6062 122.249 109.999 115.305C125.914 108.124 138.542 95.061 143.245 78.2464C148.245 60.3661 146.086 40.8373 134.988 25.9532C123.458 10.4909 105.009 -0.898103 85.8429 1.26423Z" stroke="url(#paint0_linear_7631_390)" stroke-width="2" />
+                <rect y="38.8344" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect y="49.9258" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect y="61.0173" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect y="72.1088" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect y="83.2003" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect y="94.2917" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect y="105.383" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect y="116.475" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.0039" y="38.8344" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.0039" y="49.9257" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.0039" y="61.0173" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.0039" y="72.1088" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.0039" y="83.2001" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.0039" y="94.2917" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.0039" y="105.383" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="12.0039" y="116.475" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.0039" y="38.8344" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.0039" y="49.9257" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.0039" y="61.0173" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.0039" y="72.1088" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.0039" y="83.2001" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.0039" y="94.2917" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.0039" y="105.383" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="24.0039" y="116.475" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="36.0078" y="38.8344" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="36.0078" y="49.9257" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="36.0078" y="61.0173" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="36.0078" y="72.1088" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="36.0078" y="83.2001" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="36.0078" y="94.2917" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="36.0078" y="105.383" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="36.0078" y="116.475" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="48.0117" y="38.8344" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="48.0117" y="49.9258" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="48.0117" y="61.0173" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="48.0117" y="72.1088" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="48.0117" y="83.2003" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="48.0117" y="94.2917" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="48.0117" y="105.383" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="48.0117" y="116.475" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <defs>
+                    <linearGradient id="paint0_linear_7631_390" x1="-3.0622" y1="-53.0978" x2="123.418" y2="81.9139" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#FBC524" />
+                        <stop offset="0.52" stop-color="#E939D9" />
+                        <stop offset="1" stop-color="#2ABAE9" />
+                    </linearGradient>
+                </defs>
+            </svg>
+
+        ),
+        elipssix: (
+            <svg width="44" height="82" viewBox="0 0 44 82" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3.74219" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="3.74219" y="11.0913" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="3.74219" y="22.1829" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="3.74219" y="33.2744" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="3.74219" y="44.3657" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="3.74219" y="55.4573" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="3.74219" y="66.5488" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="3.74219" y="77.6401" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="15.7422" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="15.7422" y="11.0913" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="15.7422" y="22.1829" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="15.7422" y="33.2744" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="15.7422" y="44.3657" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="15.7422" y="55.4573" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="15.7422" y="66.5488" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="15.7422" y="77.6401" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="27.7461" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="27.7461" y="11.0913" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="27.7461" y="22.1829" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="27.7461" y="33.2744" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="27.7461" y="44.3657" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="27.7461" y="55.4573" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="27.7461" y="66.5488" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="27.7461" y="77.6401" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="39.75" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="39.75" y="11.0914" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="39.75" y="22.1829" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="39.75" y="33.2744" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="39.75" y="44.3658" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="39.75" y="55.4573" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="39.75" y="66.5488" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+                <rect x="39.75" y="77.6401" width="3.49443" height="3.79851" rx="1" fill="#D9D9D9" />
+            </svg>
+
+        ),
+        elipsseven: (
+            <svg width="63" height="122" viewBox="0 0 63 122" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M61.089 1.26417C43.4917 3.24952 34.9381 21.6426 24.1262 35.6679C13.6834 49.2143 -1.43102 61.9044 1.32953 78.7845C4.20922 96.3931 20.7346 107.849 37.095 114.969C52.5786 121.707 69.8523 122.249 85.2447 115.304C101.16 108.124 113.788 95.0609 118.491 78.2464C123.492 60.3661 121.332 40.8372 110.234 25.9531C98.7043 10.4908 80.255 -0.898164 61.089 1.26417Z" stroke="url(#paint0_linear_273_2292)" stroke-width="2" />
+                <defs>
+                    <linearGradient id="paint0_linear_273_2292" x1="-27.8161" y1="-53.0979" x2="98.6641" y2="81.9138" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#FBC524" />
+                        <stop offset="0.52" stop-color="#E939D9" />
+                        <stop offset="1" stop-color="#2ABAE9" />
+                    </linearGradient>
+                </defs>
+            </svg>
 
         )
 

@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import React from 'react'
+import Icons from './common/Icons'
 
 const Mission = () => {
     return (
@@ -40,6 +41,9 @@ const Mission = () => {
                     </div>
                 </div>
 
+            </div>
+            <div className=' absolute right-0 -mt-19'>
+                <Icons icon={'elipsone'}/>
             </div>
         </div>
     )

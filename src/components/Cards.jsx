@@ -37,7 +37,6 @@ const Cards = () => {
                             </div>
                         )
                     }
-
                     return (
                         <div
                             key={card.id}
@@ -61,7 +60,9 @@ const Cards = () => {
                     )
                 })}
             </div>
-
+            <div className=' absolute right-0 -mt-120'>
+                <Icons icon={'elipsthree'} />
+            </div>
             <div className='max-w-[761.1px] px-4 sm:px-0 mx-auto w-full flex flex-col items-center min-h-[198.1px] pt-7.25 bg-[linear-gradient(90.79deg,#2ABAE9_0.27%,#1B77CC_98.57%)] mt-25.25 rounded-2xl'>
                 <h2 className='text-40 text-white text-center font-medium leading-100 Outfit '>Join our waitlist</h2>
                 <div className="p-px rounded-[100px] mt-7.75 max-w-[464.1px] w-full bg-[linear-gradient(90.79deg,#994FFF_0.27%,#4AB6FE_98.57%)]">

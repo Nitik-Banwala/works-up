@@ -62,7 +62,7 @@ const Explore = () => {
                         >
                             {SLIDER.map((item, index) => (
                                 <SwiperSlide key={index} className="w-[267.1px]! bg-white">
-                                    <div className="w-[267.1px] flex flex-col items-center text-center justify-center hover:border-white duration-500 hover:shadow-[0px_1px_30px_0px_#0000001A] rounded-lg min-h-[249.1px] border border-black/10">
+                                    <div className="w-[267.1px] cursor-pointer flex flex-col items-center text-center justify-center hover:border-white duration-500 hover:shadow-[0px_1px_30px_0px_#0000001A] rounded-lg min-h-[249.1px] border border-black/10">
                                         <Icons icon={item.icon} />
                                         <p className="mt-8.25 mb-4 text-xl text-dark font-medium leading-110">
                                             {item.heading}

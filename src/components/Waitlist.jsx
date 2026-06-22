@@ -37,6 +37,9 @@ const Waitlist = () => {
                     })}
                 </div>
             </div>
+            <div className=' absolute left-0'>
+                <Icons icon={'elipstwo'}/>
+            </div>
             <Counter/>
         </div>
     )

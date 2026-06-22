@@ -26,7 +26,7 @@ const Navbar = () => {
                     <div className='hidden lg:flex items-center flex-row gap-8.25'>
                         {NAV_LINKS.map((item, index) => (
                             <div key={index}>
-                                <Link href='/' className='text-black/70 font-normal text-base'>
+                                <Link href='/' className='text-black/70 hover:underline duration-500 font-normal text-base'>
                                     {item}
                                 </Link>
                             </div>

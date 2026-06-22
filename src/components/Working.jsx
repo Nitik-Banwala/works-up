@@ -6,6 +6,9 @@ import { WORKING_DATA } from '@/utils/helper'
 const Working = () => {
     return (
         <div className='bg-lime md:mt-30 mt-10 px-4 '>
+            <div className=' absolute left-0'>
+<Icons icon={'elipsfour'}/>
+            </div>
             <div className=' mx-auto max-w-285 w-full py-13 flex flex-col items-center'>
                 <Icons icon={'line'} />
                 <h2 className='font-medium text-40 leading-120 mt-2.5 text-dark text-center'>

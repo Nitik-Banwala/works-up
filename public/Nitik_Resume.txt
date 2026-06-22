@@ -1,0 +1,60 @@
+NITIK - FRONTEND DEVELOPER & REACT LEARNER
+===========================================
+
+CONTACT INFORMATION
+-------------------
+Email: nitik@example.com
+LinkedIn: linkedin.com/in/nitik
+GitHub: github.com/nitik
+Portfolio: https://nitik-portfolio.com
+
+PROFESSIONAL SUMMARY
+--------------------
+Passionate frontend developer with expertise in HTML5, CSS3, JavaScript, and React.
+Focused on creating beautiful, responsive web experiences with clean, maintainable code.
+Continuously learning and exploring modern web technologies and frameworks.
+
+TECHNICAL SKILLS
+----------------
+Frontend: HTML5, CSS3, JavaScript ES6+, React.js
+Styling: SCSS, Tailwind CSS, Bootstrap
+Tools: Git, GitHub, npm, Webpack, Vite, VS Code, Figma
+Animation: GSAP, CSS Animations, Lottie
+Currently Learning: TypeScript, Next.js, Three.js
+
+FEATURED PROJECTS
+-----------------
+1. E-Commerce Platform
+   - Modern shopping platform with product filtering and cart management
+   - Technologies: React, CSS, REST APIs
+   - Features: Responsive design, dynamic product loading, checkout flow
+
+2. Weather Dashboard
+   - Real-time weather application with 5-day forecast
+   - Technologies: JavaScript, OpenWeather API, CSS
+   - Features: Location search, animated UI, weather alerts
+
+3. Task Management App
+   - Feature-rich task manager with drag-and-drop functionality
+   - Technologies: React Hooks, LocalStorage, SCSS
+   - Features: Categories, priorities, data persistence
+
+4. Creative Portfolio
+   - Interactive portfolio with smooth animations
+   - Technologies: HTML, CSS, JavaScript
+   - Features: Parallax effects, responsive design
+
+EDUCATION & LEARNING
+--------------------
+Self-Taught Developer (2023 - Present)
+- Completed multiple online courses on freeCodeCamp, Udemy
+- Active learner on MDN Web Docs and official documentation
+- Building real-world projects to solidify knowledge
+
+INTERESTS
+---------
+- Frontend Development
+- UI/UX Design
+- Web Animation
+- Open Source Contribution
+- Continuous Learning

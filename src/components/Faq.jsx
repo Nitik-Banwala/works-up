@@ -28,6 +28,9 @@ export default function Faq() {
 
   return (
     <section className="mx-auto w-full flex items-center flex-col max-w-6xl px-4 pb-5 pt-16">
+      <div className=" absolute right-0">
+<Icons icon={'elipsseven'}/>
+      </div>
       <Icons icon={'line'} />
       <h2 className='font-medium text-40 leading-120 mb-17 mt-2.5 text-dark text-center'>
         Frequently Awesome Questions
@@ -71,7 +74,7 @@ export default function Faq() {
                 </button>
 
                 {isOpen && (
-                  <p className="mt-6.25 text-base font-normal leading-170  text-black/70">
+                  <p className="mt-6.25 text-base font-normal leading-170 Inter text-black/70">
                     {faq.answer}
                   </p>
                 )}

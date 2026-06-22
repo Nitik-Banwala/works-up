@@ -26,7 +26,7 @@ const Hero = () => {
                 placeholder='Enter email to join waitlist'
                 className="rounded-[100px] Inter pl-5.5 w-full bg-white outline-none text-sm"
               />
-              <div className='w-17.5 h-9 flex items-center justify-center rounded-4xl bg-[linear-gradient(90.79deg,#2ABAE9_0.27%,#1B77CC_98.57%)] shrink-0'>
+              <div className='w-17.5 h-9 flex items-center cursor-pointer justify-center rounded-4xl bg-[linear-gradient(90.79deg,#2ABAE9_0.27%,#1B77CC_98.57%)] shrink-0'>
                 <Icons icon={'arrow'} />
               </div>
             </div>
